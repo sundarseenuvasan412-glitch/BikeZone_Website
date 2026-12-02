@@ -85,7 +85,7 @@ function App() {
         <a className="brand" href="#/"><span className="brand-mark">BZ</span><span>Bike<span className="accent">Zone</span></span></a>
         <p>Find your ride. Feel the road.</p>
         <div className="footer-links"><a href="#/bikes">Explore bikes</a><a href="#/about">Our story</a><a href="#/contact">Get in touch</a></div>
-        <small>© 2025 BikeZone Motors. Ride safe, ride free.</small>
+        <small>© 2026 BikeZone Motors. Ride safe, ride free.</small>
       </footer>
       {compare.length > 0 && currentPage !== "compare" && <button className="compare-float" onClick={() => navigate("/compare")}>⇄ Compare ({compare.length}/2) <span>→</span></button>}
       {notice && <div role="status" className="toast">{notice}</div>}
